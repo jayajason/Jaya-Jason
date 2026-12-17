@@ -1,26 +1,39 @@
-# Smart Self-Cleaning Surveillance Camera
+# Hi, I’m Jaya Jason F 👋
 
-## Problem
-Dirt on a camera lens degrades surveillance footage.
+**Final-year Electronics and Communication Engineering student** at Sri Sairam Engineering College, Chennai.
+I build with embedded systems, IoT, Python and application development.
 
-## Features
-- Detects lens contamination from image quality
-- Cleans with a servo-driven wiper and water spray
-- Alerts if cleaning is unsuccessful
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2)](https://www.linkedin.com/in/jayajason56)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836)](mailto:jayajason55@gmail.com)
 
-## How it works
-Check image quality → wipe and spray if poor → check again → alert if still poor
+## 🚀 Projects
 
-## Hardware and software
-_Add the exact board, sensors, actuators and libraries you used._
+| Project | What it does |
+|---|---|
+| [Smart Water Filter Monitoring](projects/smart-water-filter/README.md) | Detects clogging from water flow, triggers backwashing and checks recovery |
+| [Self-Cleaning Surveillance Camera](projects/self-cleaning-camera/README.md) | Detects a dirty lens, cleans it and verifies image quality |
 
-## Circuit and demo
-_Add a circuit diagram, photos and a demo video link._
+## 🛠️ Skills
 
-## Code
-_Upload your source code to this folder and explain how to run it._
+- **Programming:** Python, C, SQL
+- **IoT and embedded:** ESP32, Arduino, sensors, servo motors, embedded systems (fundamentals)
+- **Database:** MySQL
+- **Design:** EasyEDA, Figma
+- **Tools:** Google Colab, Streamlit
 
-## Results
-_Add what you tested and what you observed._
+## 💼 Experience
 
-[← Back to portfolio](../../README.md)
+**Intern, Sri Sairam Techno Incubator Foundation** (10 June – 10 July 2025)
+
+Developed embedded and IoT projects using ESP32, Arduino, sensors and servo motors, including wireless vehicle control, vehicle safety systems, self-cleaning camera systems and smart water filter monitoring.
+
+## 🎓 Education
+
+- **B.E. Electronics and Communication Engineering**, Sri Sairam Engineering College, Chennai (2023 – 2027), CGPA 8.37
+- **Class 12**, Karaikudi Maharishi Vidya Mandir Matriculation Higher Secondary School (2023), 90.50%
+
+## ✨ More
+
+- **Certifications:** English Typewriting (Pre-Junior, Junior and Senior)
+- **Strengths:** Problem solving, teamwork, communication, adaptability
+- **Languages:** Tamil, English
