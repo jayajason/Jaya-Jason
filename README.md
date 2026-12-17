@@ -1,15 +1,15 @@
-# Smart Water Filter Condition Monitoring
+# Smart Self-Cleaning Surveillance Camera
 
 ## Problem
-Water filters clog over time, which reduces their performance.
+Dirt on a camera lens degrades surveillance footage.
 
 ## Features
-- Monitors water flow to detect clogging
-- Triggers backwashing automatically
-- Measures flow recovery after cleaning
+- Detects lens contamination from image quality
+- Cleans with a servo-driven wiper and water spray
+- Alerts if cleaning is unsuccessful
 
 ## How it works
-Measure flow → compare with threshold → backwash if low → measure recovery
+Check image quality → wipe and spray if poor → check again → alert if still poor
 
 ## Hardware and software
 _Add the exact board, sensors, actuators and libraries you used._
